@@ -38,4 +38,4 @@ Expected: matches `^PowerShell 7\.\d+\.\d+`.
 - The command is `pwsh`, not `powershell`. `powershell` still starts the old version.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

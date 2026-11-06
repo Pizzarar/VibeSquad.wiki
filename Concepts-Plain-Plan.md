@@ -14,4 +14,4 @@ It does not have code, file names or tech choices. The agents pick those.
 > **Aub:** My early "build me X" plans named features but never said how they should work together. Each part worked, and together they sucked (a patchwork zombie). Saying "done when" for the whole thing, and not only each part, is what fixes that.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

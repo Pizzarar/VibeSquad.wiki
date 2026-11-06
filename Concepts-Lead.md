@@ -13,4 +13,4 @@ In any other agent, start a new chat, paste your plan, and say "act as the Lead:
 Next: [Step 2](Guide-02-lead-and-workers). Part of [ROLO](ROLO): Organize.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

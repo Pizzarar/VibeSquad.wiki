@@ -63,4 +63,4 @@ Expected: one row with the slicer's name and a version matching the table above 
 Ask: "Write a Python script that generates an STL of a parametric cable clip: inner diameter, wall, width, with the numbers at the top." Open it in your slicer, check the dimensions, and print it. Change the numbers, rerun, print another. If you don't want to code STL, ask for an OpenSCAD file instead and open it in OpenSCAD (not in this kit: UNVERIFIED install).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

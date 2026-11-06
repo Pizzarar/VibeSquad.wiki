@@ -41,9 +41,9 @@ Good to know:
 | `Maps/` | Notes that link the steps in order |
 | `Notebook/` | Aub's raw notes. Private; only the [README](Notebook-README) is shared |
 | [START_HERE.md](START_HERE) | The instructions the setup agent follows |
-| [AGENTS.md](https://github.com/Pizzarar/VibeSquad/blob/master/guide/AGENTS.md) | Rules for the setup agent (`CLAUDE.md` just points to it) |
+| [AGENTS.md](https://github.com/Pizzarar/VibeSquad/blob/v0.2.7/guide/AGENTS.md) | Rules for the setup agent (`CLAUDE.md` just points to it) |
 | `Setup/modules/` | One short page per tool (how to install and check it) |
 | `Setup/templates/` | Starter files for your own projects |
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

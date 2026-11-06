@@ -26,4 +26,4 @@ In any other agent, rename each chat by hand. Use the same pattern.
 > **Aub:** I kept replying in lanes I shouldn't have been in, like talking straight to a DeepSeek auditor or an art lead. Naming helped, but what actually fixed it was VibeSquad.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

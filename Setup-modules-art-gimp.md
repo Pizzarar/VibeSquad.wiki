@@ -39,4 +39,4 @@ Expected: a row named `GIMP` with a version like `3.x`. Then open the app once.
 - The first launch can look frozen. Give it a minute.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

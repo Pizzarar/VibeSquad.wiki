@@ -40,4 +40,4 @@ Expected: a row named `Krita` with a version like `5.x`. Then open the app once 
 - Krita is raster (pixels). For clean shapes that you will laser or CNC cut, use [Inkscape](Setup-modules-art-inkscape).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

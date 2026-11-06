@@ -17,4 +17,4 @@ This is the home screen. Each product is a Squad in the left column, and each fe
 Next: [ROLO](ROLO), then [Step 1](Guide-01-you-and-a-buddy).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

@@ -115,4 +115,4 @@ The Network & Remote tab sets who can reach the daemon.
 Pair this with the LAN checkbox above. Leave all of it on its defaults unless you are setting up another device.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

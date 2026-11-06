@@ -34,4 +34,4 @@ See [Start](Maps-Start) for all the steps in order.
 > **Aub:** I kept asking the agents to build features, and each part they made was perfect, but together it didn't work. Neither of us was thinking about how the parts fit into the whole. We were only thinking about how to build *that one thing*. Then it clicked. They already know how to build each part. My job is to figure out what the parts are, then guide them on how the parts connect.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._

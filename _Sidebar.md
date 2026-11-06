@@ -101,4 +101,4 @@
   - templates/hooks
     - [Context guard hook (Claude Code only)](Setup-templates-hooks-README)
 
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7._

@@ -43,4 +43,4 @@ Expected: a row named `FreeCAD` with a version like `1.1`. Then open the app and
 Ask: "Write a FreeCAD Python macro that makes a parametric box with these three variables at the top: length, width, height, and 3 mm wall." Run it in FreeCAD (**Macro > Macros**), then change a variable and run it again. The model rebuilds from your script, so you can rerun it any time.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/master/guide) at master; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
