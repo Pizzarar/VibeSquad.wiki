@@ -13,4 +13,4 @@ the multi-agent setup; skip them with a single Claude Code session.
 - `hooks/`: *(Level 2, also useful at Level 1)* the context guard (Claude Code only) that warns at the handoff marks; see `hooks/README.md` for install and the test command.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

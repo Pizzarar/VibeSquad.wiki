@@ -5,7 +5,7 @@ A Buddy is the agent you talk to first. It is a normal chat with an AI agent, ke
 What a Buddy does:
 
 - Listens to what you want and asks short questions.
-- Explains, in plain English, how similar programs work.
+- Helps you think through how one works in plain English.
 - Parks side ideas so they do not get lost.
 - Ends the talk with a [plain plan](Concepts-Plain-Plan).
 
@@ -22,4 +22,4 @@ In any other agent, say "act as my Buddy: ask questions, explain things, do not 
 Used in: [Step 1](Guide-01-you-and-a-buddy), [ROLO](ROLO).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

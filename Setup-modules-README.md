@@ -76,4 +76,4 @@ install, macOS, Verify and First run sections.
 | opencode | providers | 1 | npm | 2026-11-01 (install and free-model pages read; not run) |
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

@@ -50,4 +50,4 @@ replace the Windows username in the path with `<user>`.
 - Pixel art tip: in Project Settings set the default texture filter to **Nearest** so sprites stay sharp. See the pixel modules for tools to draw them.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

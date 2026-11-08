@@ -39,4 +39,4 @@ None. Your name and email for commits are set in the logins phase.
 - Official download page, if winget is unavailable: https://git-scm.com/downloads/win (cited by the Claude Code docs).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

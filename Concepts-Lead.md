@@ -4,7 +4,7 @@ A Lead is the agent that runs the work once you have a [plain plan](Concepts-Pla
 
 A Lead's context fills up over a long job. When it gets heavy, it writes a handoff note and a fresh Lead takes over.
 
-**VibeSquad:** the Lead is a second chat. You start it with **+ NEW AGENT** (click **FULL** on the Squad page first; the default page hides it) (pick a Lead profile in **PROFILE**, then **Spawn agent**), or your Buddy starts it through Paseo. The Buddy's **✓ Handed off** button only marks the plan as handed over. The Lead shows as "RUNS THE WORK" in **FULL** view, and shows its workers under it. If it needs a decision from you, it sets the `needs-you` flag and its card moves up.
+**VibeSquad:** the Lead is a second chat. You start it with **+ NEW AGENT** (click **FULL** on the Squad page first; the default page hides it) (pick a Lead profile in **PROFILE**, then **Spawn agent**), or your Buddy starts it through VibeSquad. Handing a plan on does not start a Lead by itself: the Buddy's **⇄ Handoff** button starts a fresh Buddy from its summary, and once a plan has been handed to a Lead the Buddy offers **↻ Restart from summary**. **✓ Hand off plan & close topic** hands one topic's plan on and closes that chat. The Lead shows as "RUNS THE WORK" in **FULL** view, and shows its workers under it. If it needs a decision from you, it sets the `needs-you` flag and its card moves up.
 
 In any other agent, start a new chat, paste your plan, and say "act as the Lead: split this into small jobs and give them to workers". The kit's `Setup/templates/LEAD_RULES.md` has rules you can drop into your project.
 
@@ -13,4 +13,4 @@ In any other agent, start a new chat, paste your plan, and say "act as the Lead:
 Next: [Step 2](Guide-02-lead-and-workers). Part of [ROLO](ROLO): Organize.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

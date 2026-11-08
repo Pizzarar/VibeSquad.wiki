@@ -6,7 +6,7 @@ ROLO is four parts: Riff, Organize, Loop, Own.
 
 ## Riff
 
-Talk to a [Buddy](Concepts-Buddy). Say what you want in your own words. Then ask it to explain, in plain English, how programs like yours work. Ask what already does this, and how. You learn the how from it. You do not need to know it first.
+Talk to a [Buddy](Concepts-Buddy). Say what you want in your own words. Then think through how one works in plain language: walk through how you picture it working, and talk the pieces out with the Buddy. You learn the how from it. You do not need to know it first.
 
 ## Organize
 
@@ -34,4 +34,4 @@ See [Start](Maps-Start) for all the steps in order.
 > **Aub:** I kept asking the agents to build features, and each part they made was perfect, but together it didn't work. Neither of us was thinking about how the parts fit into the whole. We were only thinking about how to build *that one thing*. Then it clicked. They already know how to build each part. My job is to figure out what the parts are, then guide them on how the parts connect.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

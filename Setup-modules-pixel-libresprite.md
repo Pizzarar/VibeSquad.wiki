@@ -49,4 +49,4 @@ Expected: at least one `.exe` with a size above 0 (UNVERIFIED: the exe name insi
 - The [piskel-mcp](Setup-modules-pixel-piskel-mcp) module hands you PNG or GIF files to refine in this app.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

@@ -19,4 +19,4 @@ Used in [Step 2](Guide-02-lead-and-workers). Part of [ROLO](ROLO): Organize.
 > **Aub:** When we first shipped VibeSquad, it wasn't actually applying any profiles or instructions. We went right back to 300k-context chats for a while before anyone noticed.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

@@ -61,4 +61,4 @@ Concrete, checkable bullets. "A fresh agent can go from clone to X with no guess
 What we are deliberately not doing, so nobody drifts into it.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

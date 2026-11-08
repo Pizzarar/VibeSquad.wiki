@@ -15,9 +15,9 @@ A [Buddy](Concepts-Buddy) is a chat for thinking.
 
 In VibeSquad, click **+ New squad** at the bottom of the left column. A [Squad](Concepts-Squads) is one product, and this window creates it.
 
-![The New Squad window: Folder path or Clone repo URL, Squad name, Start a Buddy, and a Create button](assets/assets-screenshots-02-new-squad-modal.png)
+![The New Squad window: Folder path, Squad name, Start a Buddy with BRAINSTORM - CLAUDE and BRAINSTORM - GEMINI chips, and Cancel and Create buttons](assets/assets-screenshots-02-new-squad-modal.png)
 
-Pick **Folder path** and type your project folder (or choose **Clone repo URL** to copy one from GitHub). Give it a **Squad name**. Leave **Start a Buddy** ticked, pick **BRAINSTORM - CLAUDE** or **BRAINSTORM - GEMINI**, and click **Create**. The Buddy's chat opens as "TALK HERE". Use a **new, empty project folder** for this. Leave the `guide` squad alone: it is only for the setup chat.
+Type your project folder in **Folder path**. Give it a **Squad name**. Leave **Start a Buddy** ticked, pick **BRAINSTORM - CLAUDE** or **BRAINSTORM - GEMINI**, and click **Create**. The Buddy's chat opens as "TALK HERE". Use a **new, empty project folder** for this. Leave the `guide` squad alone: it is only for the setup chat.
 
 Already have a Squad and want a new feature? Click **+ TEAM** in the Squad's header, or the **New idea** card, and a fresh Buddy starts for it. Either way, type:
 
@@ -35,15 +35,15 @@ Example:
 
 You should see: a few short questions back. Answer them. If you do not know, say "I don't know, what do you suggest?".
 
-## 3. Ask what already does this
+## 3. Think through how one works in plain language
 
-This is the key move. Type:
+This is the key move. Describe how you picture it working, in plain English. Type:
 
-> What already does this? Explain in plain English what programs like it do, and how they work.
+> I picture it like this: the player sets a price, customers come by faster or slower depending on the weather, and each sale adds to the money. Walk me through the pieces of how that works, and fill in the parts I'm leaving out.
 
-You should see: a few real examples, and a plain description of the parts inside them. Ask follow-ups until the parts make sense. For example: "Why does it need a save file?" or "What is the hard part?"
+You should see: the Buddy fills in the missing pieces in plain English and asks where it is not sure. Ask follow-ups until the parts make sense. For example: "Why does it need a save file?" or "What is the hard part?"
 
-Now you know the how, because the Buddy taught you. Say which examples you like and which you do not.
+Now you know the how, because you and the Buddy worked it out together. Say which parts feel right and which do not.
 
 ## 4. Park side ideas
 
@@ -65,7 +65,7 @@ Open PLAN.md and read it. If something is wrong, say what, and ask for a fix.
 
 Click the **New idea** card on the Squad's home screen. The **New idea** window asks for a team name and "I just thought of…". Click **Create team** and that idea gets its own team and Buddy. Use **Add to existing team** to drop it into a team you already have. It says "No lead until you approve a plan", so nothing runs until you say so.
 
-![The New Idea window: New team or Add to existing team, a name, I just thought of…, and Create team](assets/assets-screenshots-03-new-idea-dialog.png)
+![The New Idea window: the + New team and Add to existing team tabs, a team Name, an "I just thought of…" box, the Buddy chips, and Create team](assets/assets-screenshots-03-new-idea-dialog.png)
 
 Keep one Buddy for one topic. See [Working with Squads](Concepts-Squads).
 
@@ -78,11 +78,11 @@ Keep one Buddy for one topic. See [Working with Squads](Concepts-Squads).
 
 If you cannot say yes to every line, stay in the chat and keep refining. That is the Loop part of ROLO, and it starts here.
 
-> **Aub:** I started out wanting to build my own orchestrator from scratch. Claude pointed me to Paseo. Paseo led me to brainstorm chats. Brainstorming eventually led me to build VibeSquad on top of Paseo instead of writing an orchestrator from the ground up. Asking what already exists saved me from building the whole thing myself.
+> **Aub:** I started out wanting to build my own orchestrator from scratch. Claude pointed me to Paseo. Paseo led me to brainstorm chats. Brainstorming eventually led me to build VibeSquad, first on top of Paseo by getpaseo and now on its own built-in runner. Talking through how one works in plain language, piece by piece, is what got me there.
 
 ## Next
 
 Step 2: hand the plan to a [Lead](Concepts-Lead). Back to [Start](Maps-Start).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

@@ -64,4 +64,4 @@ Expected: prints install and settings diagnostics without starting a session.
   without it, it uses PowerShell. This kit installs Git first anyway.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._

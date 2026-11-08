@@ -42,4 +42,4 @@ Expected: one row named `Unity Hub` with a version like `3.x`. Then a **human ch
 - The editor takes a lot of disk space. Choose the install drive in the Hub settings if C: is tight.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.7/guide) at v0.2.7; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
