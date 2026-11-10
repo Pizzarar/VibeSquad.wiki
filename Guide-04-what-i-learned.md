@@ -57,4 +57,4 @@ Starting from an empty folder is a different job from changing an existing proje
 [Step 5: pass it on](Guide-05-pass-it-on). Back to [Start](Maps-Start).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

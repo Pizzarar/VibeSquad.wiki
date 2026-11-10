@@ -44,4 +44,4 @@ Wiki pages for the app.
 Need to set up your PC first? See [Setup](START_HERE).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

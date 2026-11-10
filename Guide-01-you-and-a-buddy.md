@@ -85,4 +85,4 @@ If you cannot say yes to every line, stay in the chat and keep refining. That is
 Step 2: hand the plan to a [Lead](Concepts-Lead). Back to [Start](Maps-Start).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

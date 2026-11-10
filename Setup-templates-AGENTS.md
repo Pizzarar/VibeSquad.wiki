@@ -165,4 +165,4 @@ Use `REPORT_FORMAT.md`. Reviewers and auditors use the same header with `FINDING
 commits and diff.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

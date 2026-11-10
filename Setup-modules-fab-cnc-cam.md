@@ -68,4 +68,4 @@ Expected: G-code like `G21` or `G90`, in a file with a size above 0. For Easel, 
 Ask: "Write a Python script that creates an SVG of a 100x100 mm sign with a 5 mm rounded border and my name carved in text, with parameters at the top." Import it into Carbide Create or Easel (File > Import), set up a V-bit or end mill toolpath, and export G-code. Change the size in the script and rerun it when you want a different one.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

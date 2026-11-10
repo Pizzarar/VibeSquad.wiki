@@ -116,4 +116,4 @@ is linked here, not copied.
 - For any npm command a provider module asks for, use `npm.cmd`, not `npm` (see `core/node.md`).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

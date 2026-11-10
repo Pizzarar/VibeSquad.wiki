@@ -120,4 +120,4 @@ Pairing is always required, even with the network switch on. Treat the code like
 - **Safe default:** off. Turn it on only on a network you trust.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

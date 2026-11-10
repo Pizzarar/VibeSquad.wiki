@@ -23,4 +23,4 @@ Used in [Step 2](Guide-02-lead-and-workers). Buddies get the same treatment: a h
 > This is why the handoff is at 100k-150k. You hand off to save money, not because the work gets worse.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

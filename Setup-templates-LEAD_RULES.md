@@ -82,4 +82,4 @@ All of `AGENTS.md` still applies to the Lead. These rules only add to it.
     *Why: two parallel suites started several runners on one home and froze the PC (11-06).*
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

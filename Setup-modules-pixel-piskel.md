@@ -46,4 +46,4 @@ Expected: the file is listed with a size above 0. Then say "done".
 - For 3D low-poly and voxel art, Blockbench is mentioned in [blender](Setup-modules-game-blender).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

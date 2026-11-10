@@ -46,4 +46,4 @@ proof line, replace any username in a path with `<user>`.
 - Old tutorials for Inkscape 0.9x use different menus.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._

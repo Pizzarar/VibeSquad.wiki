@@ -99,4 +99,4 @@ A Lead that runs long gets slow and costly. When it is heavy, it should write a 
 [Step 3: back to you](Guide-03-back-to-you). Back to [Start](Maps-Start).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.8/guide) at v0.2.8; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
