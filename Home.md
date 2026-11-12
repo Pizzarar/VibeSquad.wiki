@@ -1,5 +1,7 @@
 # everyone-can-vibe
 
+> **[Interactive tour: how VibeSquad works](https://pizzarar.github.io/VibeSquad/how-it-works.html)**
+
 A guide to making things with AI agents, for people who do not code. It is also an [Obsidian](https://obsidian.md) vault, and it holds a setup kit that gets a Windows PC ready.
 
 Built for VibeSquad. You can point any agent at this folder and it'll walk you through it. Buddy means this chat; Lead means a second chat you hand the plan to.
@@ -37,13 +39,13 @@ Good to know:
 |---|---|
 | [ROLO.md](ROLO) | The method on one page: Riff, Organize, Loop, Own |
 | `Guide/` | The walkthrough, one step per sitting. Start at [Maps/Start.md](Maps-Start) |
-| `Concepts/` | Short notes on the words used, such as [Buddy](Concepts-Buddy) |
+| `Concepts/` | Short notes on the words used, such as [Buddy](Concepts-Buddy) and [Normal and Psycho](Concepts-Modes) |
 | `Maps/` | Notes that link the steps in order |
 | `Notebook/` | Aub's raw notes. Private; only the [README](Notebook-README) is shared |
 | [START_HERE.md](START_HERE) | The instructions the setup agent follows |
-| [AGENTS.md](https://github.com/Pizzarar/VibeSquad/blob/v0.2.9/guide/AGENTS.md) | Rules for the setup agent (`CLAUDE.md` just points to it) |
+| [AGENTS.md](https://github.com/Pizzarar/VibeSquad/blob/v0.3.0/guide/AGENTS.md) | Rules for the setup agent (`CLAUDE.md` just points to it) |
 | `Setup/modules/` | One short page per tool (how to install and check it) |
 | `Setup/templates/` | Starter files for your own projects |
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

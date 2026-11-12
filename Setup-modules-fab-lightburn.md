@@ -46,4 +46,4 @@ Expected: a row named `LightBurn` with a version like `2.1`. Then open the app o
 Ask: "Write a Python script that creates an SVG coaster, 90 mm across, with a living hinge pattern ring and a cut line, in two colours: red for the cut, blue for the engrave." Import the SVG in LightBurn, check that you see two layers, then run it on scrap.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

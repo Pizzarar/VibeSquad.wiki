@@ -39,4 +39,4 @@ Expected: the first line matches `^\d+\.\d+\.\d+`.
 - `code` not found: run the PATH refresh (see `START_HERE.md`), then restart your chat in VibeSquad if needed.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

@@ -42,4 +42,4 @@ Expected: a row named `Figma` with a version number.
 - Figma is not the right tool for laser or CNC art. Use [Inkscape](Setup-modules-art-inkscape).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

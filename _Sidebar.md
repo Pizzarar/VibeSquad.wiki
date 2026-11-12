@@ -10,6 +10,7 @@
 - [Cross-family review](Concepts-Cross-Family-Review)
 - [Handoff](Concepts-Handoff)
 - [Lead](Concepts-Lead)
+- [Normal and Psycho](Concepts-Modes)
 - [Naming](Concepts-Naming)
 - [Notebook](Concepts-Notebook)
 - [Outcome, not mechanism](Concepts-Outcome-not-Mechanism)
@@ -101,4 +102,4 @@
   - templates/hooks
     - [Context guard hook (Claude Code only)](Setup-templates-hooks-README)
 
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0._

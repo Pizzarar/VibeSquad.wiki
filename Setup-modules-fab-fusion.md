@@ -45,4 +45,4 @@ Expected: a row named `Autodesk Fusion` with a version like `2706.x`. Then open 
 Ask: "Write a Python script that makes a DXF of a 100x60 mm rectangle with four 5 mm corner holes, 8 mm from each edge." Import the DXF into a Fusion sketch (**Insert > Insert DXF**), extrude it, and compare the sizes with calipers or the Inspect tool.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

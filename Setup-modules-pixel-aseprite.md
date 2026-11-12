@@ -39,4 +39,4 @@ Run the PATH refresh first (see `START_HERE.md`, "PATH refresh").
 - If you do not want to pay, use [Piskel](Setup-modules-pixel-piskel) (free, in the browser) or [LibreSprite](Setup-modules-pixel-libresprite) (free, desktop).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

@@ -25,4 +25,4 @@ Used in [What I learned](Guide-04-what-i-learned).
 > **Aub:** I interrupt mid-turn a lot, because things pop into my head. I'd rather everything queue by default, with a small "send this now" button for when I really mean to steer.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

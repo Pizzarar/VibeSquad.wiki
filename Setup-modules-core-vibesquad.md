@@ -75,6 +75,10 @@ Expected: the `vs` command prints its usage text without an error (`cli/vs.mjs:2
    - **Git (optional)** (`:92`): "Installed" with a version, or an optional link.
 
    Buttons: **Check again** (`:60`) and **Continue** (`:63`).
+
+   The checklist also shows two cards, **Normal** and **Psycho**, to choose how VibeSquad looks. A
+   **Choose your layout** window with the same cards appears once on first launch. Pick either; you can
+   switch later (see [Normal and Psycho](Concepts-Modes)).
 2. **Continue** stays grey until Claude Code or Gemini is detected (`:48`). The checklist does
    not list Codex or OpenCode. If your provider is one of those, close the checklist with its close button: closing it
    also marks it done (`:57`). UNVERIFIED: how this looks on a real machine, and that Codex or OpenCode then work in
@@ -96,6 +100,7 @@ Expected: the `vs` command prints its usage text without an error (`cli/vs.mjs:2
 6. Later, to update VibeSquad: when a **Restart & Update** bar appears at the top, click it (or **Later**). You can also
    check by hand in **⚙ SETTINGS**, **About** tab. Details: [Settings](Reference-Settings), "Update channel".
    (Read from the source; UNVERIFIED on a real update.)
+   **Restart & Update** installs and restarts straight away, so finish or pause running agents first. Other restarts are gentler; see [Settings](Reference-Settings), "Unstick VibeSquad and Restart runner".
 
 ## Name agents with labels, from day one
 VibeSquad sets labels for the agents it starts. If you start agents by hand, give each one labels when
@@ -116,4 +121,4 @@ is linked here, not copied.
 - For any npm command a provider module asks for, use `npm.cmd`, not `npm` (see `core/node.md`).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

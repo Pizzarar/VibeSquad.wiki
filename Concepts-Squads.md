@@ -61,4 +61,4 @@ Split up front, and hand off anyway if a chat runs long. The full steps are in [
 Used in [Step 2](Guide-02-lead-and-workers).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

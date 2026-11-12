@@ -11,6 +11,8 @@ This is the Riff part of [ROLO](ROLO). Time: about 20 to 40 minutes.
 
 ## 1. Open a Buddy
 
+The first time VibeSquad opens, a **Choose your layout** window asks you to pick **Normal** (plain chat and cards) or **Psycho** (a pixel-art office). Either works for this guide, and you can switch later; see [Normal and Psycho](Concepts-Modes).
+
 A [Buddy](Concepts-Buddy) is a chat for thinking.
 
 In VibeSquad, click **+ New squad** at the bottom of the left column. A [Squad](Concepts-Squads) is one product, and this window creates it.
@@ -85,4 +87,4 @@ If you cannot say yes to every line, stay in the chat and keep refining. That is
 Step 2: hand the plan to a [Lead](Concepts-Lead). Back to [Start](Maps-Start).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

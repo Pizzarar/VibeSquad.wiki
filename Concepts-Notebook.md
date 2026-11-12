@@ -7,4 +7,4 @@ Only ideas that hold up get distilled into [ROLO](ROLO) and the notes in Concept
 Riff first, then keep what is worth keeping. Same loop as the method.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

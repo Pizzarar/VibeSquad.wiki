@@ -145,6 +145,8 @@ The Lead's rules live in `LEAD_RULES.md`. Only the Lead reads that file; workers
    `SendMessage` or `ListAgents` tools to report: on a team that mixes providers, the Lead may not
    be a Claude agent and never gets it. To reach the Lead mid-task (a blocker, a question), use
    `vs send <lead-id> "<message>"`. *Why: the Lead only sees what reaches it through VibeSquad.*
+   **VibeSquad:** if the Lead or Buddy you message was handed off, `vs send` delivers to its successor and the
+   reply says so (`redirectedTo`). Nothing to resend. If no live successor exists, it fails: report that instead.
 
 ### Verification (no exceptions)
 
@@ -165,4 +167,4 @@ Use `REPORT_FORMAT.md`. Reviewers and auditors use the same header with `FINDING
 commits and diff.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

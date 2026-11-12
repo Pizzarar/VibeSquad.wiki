@@ -45,4 +45,4 @@ Then `& "<that path>" --version`. UNVERIFIED: the install folder. If nothing is 
 - For 3D printing, export an STL or 3MF and open it in your [slicer](Setup-modules-fab-slicer).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

@@ -76,4 +76,4 @@ Scratch folders, briefs and reports outside the repo that the successor will nee
 - [ ] *(Level 2)* Archived the old Lead once none of its workers are still running.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._

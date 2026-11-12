@@ -46,4 +46,4 @@ Expected: contains `Logged in to github.com`.
 - No GitHub account yet? Make a free one in your browser first, then continue.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.2.9/guide) at v0.2.9; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
