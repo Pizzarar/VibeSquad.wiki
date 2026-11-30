@@ -45,4 +45,4 @@ Expected: a row named `Affinity`.
 - For laser and CNC, export SVG or DXF, then follow [inkscape-laser](Setup-modules-fab-inkscape-laser).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

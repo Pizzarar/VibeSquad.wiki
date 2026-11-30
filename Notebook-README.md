@@ -9,4 +9,4 @@ That is the same loop as the method: riff first, then keep what is worth keeping
 The loop is written up in [Notebook (concept)](Concepts-Notebook).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

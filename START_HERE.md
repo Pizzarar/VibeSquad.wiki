@@ -289,4 +289,4 @@ Each module has a `macOS:` line with a `brew` command where one exists. None of 
 show the person the command and ask before running it.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

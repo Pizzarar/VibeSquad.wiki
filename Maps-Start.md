@@ -33,6 +33,8 @@ Short notes on the words used.
 - [Working with Squads](Concepts-Squads)
 - [Naming](Concepts-Naming)
 - [Notebook](Concepts-Notebook)
+- [Needs You](Concepts-Needs-You)
+- [Normal and Psycho](Concepts-Modes)
 
 ## Reference
 
@@ -44,4 +46,4 @@ Wiki pages for the app.
 Need to set up your PC first? See [Setup](START_HERE).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

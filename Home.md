@@ -14,8 +14,8 @@ The guide is read-only. It is written for [VibeSquad](https://github.com/Pizzara
 
 1. Get this guide: on the VibeSquad repo page click **Code → Download ZIP** and unzip it somewhere you will find it again. (If you already have Git, `git clone` works too.) You only need the `guide` folder inside it: that is the folder you open for the setup chat. Do not open the whole repo folder; it is the VibeSquad source code and the chat would read the wrong files.
 2. Install your AI provider and sign in with your own account. Claude plan: [Claude Code](Setup-modules-providers-claude-code). ChatGPT plan: [Codex](Setup-modules-providers-codex). Google licence or API key: [Node.js](Setup-modules-core-node), then [Gemini](Setup-modules-providers-gemini). No subscription: [Node.js](Setup-modules-core-node), then [OpenCode](Setup-modules-providers-opencode) and its free models.
-3. Download `VibeSquad-setup.exe` from the [latest VibeSquad release](https://github.com/Pizzarar/VibeSquad/releases/latest) and run it. On first launch choose **💻 Run agents on this PC**. The **Setup Checklist** checks for Claude Code, Gemini / Antigravity and Git (optional). There is nothing big to download: VibeSquad has its own built-in runner. Once Claude Code or Gemini shows a tick, click **Continue**. (Codex and OpenCode users: the checklist does not list them, so close it with **✕** instead.) Steps and checks: [Setup/modules/core/vibesquad.md](Setup-modules-core-vibesquad). To run VibeSquad from source instead (advanced): [Setup/modules/advanced/vibesquad-from-source.md](Setup-modules-advanced-vibesquad-from-source).
-4. Add the `guide` folder to VibeSquad: click **+ New squad** at the bottom of the left column, type the full path of the `guide` folder in **Folder path**, leave **Start a Buddy** ticked, pick a Brainstorm profile and click **Create**. If your provider is not Claude Code or Gemini, also set up a profile in **AGENT PROFILES** (**⚙ SETTINGS**, then the **Profiles** tab). That chat is your Buddy. Type: **read START_HERE.md**
+3. Download `VibeSquad-setup.exe` from the [latest VibeSquad release](https://github.com/Pizzarar/VibeSquad/releases/latest) and run it. Windows may show "Windows protected your PC" because v0.3.0 is not Authenticode-signed: click **More info**, then **Run anyway**, only for a file from that page. On first launch choose **💻 Run agents on this PC**, VibeSquad opens in **Normal**. The **Setup Checklist** checks for Claude Code, Gemini / Antigravity and Git (optional). There is nothing big to download: VibeSquad has its own built-in runner. Once Claude Code or Gemini shows a tick, click **Continue**. (Codex and OpenCode users: the checklist does not list them, so close it with **✕** instead.) Steps and checks: [Setup/modules/core/vibesquad.md](Setup-modules-core-vibesquad). To run VibeSquad from source instead (advanced): [Setup/modules/advanced/vibesquad-from-source.md](Setup-modules-advanced-vibesquad-from-source).
+4. Add the `guide` folder to VibeSquad: click **+ New squad** at the bottom of the left column, type the full path of the `guide` folder in **Folder path**, leave **Start a Buddy** ticked, pick a Brainstorm profile (or role) and click **Create**. If your provider is not Claude Code or Gemini, also configure your provider and roles under **⚙ SETTINGS** (**Profiles** and **Runner & Providers** tabs). That chat is your Buddy. Type: **read START_HERE.md**
 5. Your first project goes in a **new, empty folder** (the setup chat makes one for you). Never use the `guide` folder or the repo folder as your project.
 
 What to expect:
@@ -43,9 +43,9 @@ Good to know:
 | `Maps/` | Notes that link the steps in order |
 | `Notebook/` | Aub's raw notes. Private; only the [README](Notebook-README) is shared |
 | [START_HERE.md](START_HERE) | The instructions the setup agent follows |
-| [AGENTS.md](https://github.com/Pizzarar/VibeSquad/blob/v0.3.0/guide/AGENTS.md) | Rules for the setup agent (`CLAUDE.md` just points to it) |
+| [AGENTS.md](https://github.com/Pizzarar/VibeSquad/blob/v0.4.0/guide/AGENTS.md) | Rules for the setup agent (`CLAUDE.md` just points to it) |
 | `Setup/modules/` | One short page per tool (how to install and check it) |
 | `Setup/templates/` | Starter files for your own projects |
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

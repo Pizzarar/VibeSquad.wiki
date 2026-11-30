@@ -14,4 +14,4 @@ Used in [What I learned](Guide-04-what-i-learned). Related: [Plain plan](Concept
 > **Aub:** Half the time I name a tool I half remember, and the agent had a better one built in.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

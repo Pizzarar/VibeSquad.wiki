@@ -41,4 +41,4 @@ Run the PATH refresh first (see `START_HERE.md`, "PATH refresh").
 Ask: "Write a script that outputs a 120x80 mm DXF plate with rounded corners and a 20 mm slot in the middle." Import it into an Onshape sketch (**Insert DXF**), extrude, then export a part.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

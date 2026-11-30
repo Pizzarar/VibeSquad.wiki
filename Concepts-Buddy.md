@@ -22,4 +22,4 @@ In any other agent, say "act as my Buddy: ask questions, explain things, do not 
 Used in: [Step 1](Guide-01-you-and-a-buddy), [ROLO](ROLO).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

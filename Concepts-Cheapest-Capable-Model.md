@@ -24,4 +24,4 @@ Used in [Step 2](Guide-02-lead-and-workers). See also [Lead](Concepts-Lead).
 > **Aub:** Basically everything moved down. I thought you needed high thinking for most work. You don't. Medium thinking on the strong models is great, even for planning and riffing.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

@@ -10,11 +10,11 @@ The guide is written for VibeSquad, the app where you chat with a Buddy and watc
 
 This is the home screen. Each product is a Squad in the left column, and each feature in it is a team.
 
-![VibeSquad home screen: the Squad list on the left, the Open RiffBot bar and the Squad's teams (Main Game, UI Lab) with the New idea card in the middle](assets/assets-screenshots-01-first-run.png)
+![VibeSquad home screen: the Needs-you list and Projects tree on the left, and the Main Game Project's Overview lane table (Main Game, UI Lab) on the right](assets/assets-screenshots-01-first-run.png)
 
 > **Aub:** My first projects were a WoW add-on, fixing friends' PCs by having agents read their logs, and some Android apps. I knew basically nothing. Everything I got looked like a patchwork zombie: each feature worked on its own, but the way they worked together sucked. I'd bought into the "make me a game, make no mistakes" meme. What I learned is that it's all about iteration.
 
 Next: [ROLO](ROLO), then [Step 1](Guide-01-you-and-a-buddy).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

@@ -18,4 +18,4 @@ Used in [Step 3](Guide-03-back-to-you). Part of [ROLO](ROLO): Own.
 > **Aub:** Gemini and Claude work great together, especially on art. Gemini is awesome at seeing what's in front of it: what's wrong and how it should be used. It's weaker at filling in the gaps. In my experience Claude is the opposite, so together they make great things. That's the pairing I use most.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

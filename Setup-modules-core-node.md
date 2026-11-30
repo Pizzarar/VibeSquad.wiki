@@ -44,4 +44,4 @@ None.
 - Use `npm.cmd` (and `npx.cmd`) instead of `npm` (`npx`) in PowerShell. Do not change the execution policy.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

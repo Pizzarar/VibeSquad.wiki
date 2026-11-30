@@ -12,6 +12,7 @@
 - [Lead](Concepts-Lead)
 - [Normal and Psycho](Concepts-Modes)
 - [Naming](Concepts-Naming)
+- [Needs You](Concepts-Needs-You)
 - [Notebook](Concepts-Notebook)
 - [Outcome, not mechanism](Concepts-Outcome-not-Mechanism)
 - [Plain plan](Concepts-Plain-Plan)
@@ -102,4 +103,4 @@
   - templates/hooks
     - [Context guard hook (Claude Code only)](Setup-templates-hooks-README)
 
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0._

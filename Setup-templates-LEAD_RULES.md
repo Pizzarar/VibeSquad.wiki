@@ -34,6 +34,7 @@ All of `AGENTS.md` still applies to the Lead. These rules only add to it.
    | "Where is X used?" | Scout (instead of the Lead reading code) |
    | Census, usage map, dead code | Audit (read-only) |
 
+   Spawn by role name plus `stakes=`: stakes picks the model; pass provider/model to override.
    Effort lives in the role profile; the Lead does not raise a worker's thinking level ad hoc.
    Never put the strongest model on read-only or mechanical work. *Why: that was burning the budget.*
 5. **Audit before accepting.** A worker report without raw terminal output, `git diff --stat`, and test
@@ -89,4 +90,4 @@ All of `AGENTS.md` still applies to the Lead. These rules only add to it.
     *Why: two parallel suites started several runners on one home and froze the PC (11-06).*
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

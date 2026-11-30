@@ -2,9 +2,9 @@
 
 What each area of VibeSquad's Settings window does, when to touch it, and the safe default. If a setting isn't listed here, you don't need it yet.
 
-Open it from the **⚙ SETTINGS** button in a Squad's header in VibeSquad. It opens a **Settings** page with a list of tabs down the left (App, Chat, Notifications, New Agent defaults, Keybindings, Team, Remote Control, Runner & Providers, Profiles, About) and a search box. Section names below are the labels you will see on screen; if one is not where you expect, click through the tabs or search for it. Where things live: **YOUR NAME** and **ALLOW OTHER DEVICES** are on the **Team** tab (the **Remote Control** tab has the full pairing flow, below), **DISPLAY & 4K UI SCALE** and **Layout vibe** (Normal or Psycho, see [Normal and Psycho](Concepts-Modes)) are on **App**, and **UPDATE CHANNEL** is on **About**. The screenshot below is the **App** tab, which opens first.
+Open it from the **⚙ SETTINGS** button in a Squad's header in VibeSquad. It opens a **Settings** page with a list of tabs down the left (App, Chat, Notifications, New Agent defaults, Keybindings, Team, Remote Control, Runner & Providers, Profiles, About) and a search box. Section names below are the labels you will see on screen; if one is not where you expect, click through the tabs or search for it. Where things live: **YOUR NAME**, **Crunch mode**, and **ALLOW OTHER DEVICES** are on the **Team** tab (the **Remote Control** tab has the full pairing flow, below), **DISPLAY & 4K UI SCALE** is on **App**, and **UPDATE CHANNEL** and **Legacy: Psycho mode** (off = Normal, the default; see [Normal and Psycho](Concepts-Modes)) are on **About**. The screenshot below is the **App** tab, which opens first.
 
-![The Settings window on its App tab: the tab list on the left, then UI density, Theme, Layout vibe, Accent color, Open in IDE and Display & 4K UI scale](assets/assets-screenshots-07a-settings-top.png)
+![The Settings window on its App tab: the tab list on the left, then UI density, Theme, Accent color, Open in IDE and Display & 4K UI scale](assets/assets-screenshots-07a-settings-top.png)
 
 ## Your name
 
@@ -29,7 +29,7 @@ The **YOUR NAME** box. This is the name VibeSquad shows on NEEDS badges, in the 
 
 ## Update channel
 
-On the **About** tab, **UPDATE CHANNEL** shows your version and two buttons:
+On the **About** tab, a **Legacy: Psycho mode** toggle switches to the old pixel-art layout (off by default). **UPDATE CHANNEL** shows your version and two buttons:
 
 - **Stable**: new releases ask before VibeSquad restarts.
 - **Beta**: rolling pre-releases install on their own, when no agent is in the middle of a turn.
@@ -44,26 +44,31 @@ How you update on Stable: a bar across the top of the window says **Update avail
 Both are on the **About** tab, on the host PC only (they don't show on a remotely connected device).
 
 - **Unstick VibeSquad**: for when sends stall. It kills stray node processes (never VibeSquad's own server, the runner, MCP servers or live agents) and restarts the runner if it is down. It then reports how many it killed and whether the runner is healthy or DOWN (and "(restarted)" if it brought it back). If the runner isn't responding, it asks "Runner not responding — restart it? Running agents stop; Spin Up resumes them in place." and offers a **Restart runner** button.
-- **Restart runner**: for when runner fixes aren't going live. It restarts the runner so the latest runner code loads. Pressing it asks first: "Restart runner? Running turns are cancelled; agents resume on next message." Choose **Restart now** or **Cancel**. Afterwards it says "Runner restarted" and how many turns it cancelled.
+- **Restart runner**: for when runner fixes aren't going live. It restarts the runner so the latest runner code loads. Pressing it asks first: "Restart runner? Nothing is cancelled: it restarts now if no agent is busy, else once they finish." Choose **Restart now** or **Cancel**. If no agent is mid-turn or holding background work, it says "Runner restarted". Otherwise it never cancels anything: it says "Runner restarts once N busy agent(s) finish", and the runner restarts by itself as soon as they are done.
 
-Three kinds of restart behave differently:
+Four kinds of restart behave differently:
 
 - **`vs restart`** (the command): waits for agents to go idle, and for background work an idle agent started (like a test run). If background work is still going when the wait runs out, it puts the restart off and stops nothing. Otherwise it restarts, then resumes the agents the restart lost and checks each one woke, with one retry. One that still won't wake is marked lost: it shows as closed in the UI, and your next message to it can resume it.
+- **`vs restart request`** (owner/Overlord only): a non-urgent request is queued for the next fixed UTC restart window (`13:00Z` or `21:00Z`; `VS_RESTART_WINDOWS` overrides). Nothing is asked or held before then, and further requests fold into the queued one. `--urgent` drains immediately.
 - **Automatic runner restart** (the server restarting the runner when new runner code is installed): waits until no turns are running and no agent holds background work, then restarts. It does not resume agents for you.
 - **Desktop Restart & Update**: installs and restarts straight away. It does neither of the above.
 
-If the server itself restarted, an agent turn that finished while it was down is replayed once, so you still get the ping. The **Restart runner** button in Settings still cancels running turns, as its prompt says.
+If the server itself restarted, an agent turn that finished while it was down is replayed once, so you still get the ping. The **Restart runner** button in Settings never cancels running turns: it waits until no agent is busy.
 
 - **Change it when:** a send hangs (try **Unstick VibeSquad** first), or after an update the runner still behaves like the old version (**Restart runner**).
-- **Safe default:** don't press either while an agent is mid-turn that you care about, since a restart cancels running turns.
+- **Safe default:** **Restart runner** is safe mid-turn (it waits for busy agents). **Unstick**'s restart of a runner that is not responding still stops running agents, so use it only when sends are stuck.
 
 ## Profiles
 
 ![The Profiles tab: the AGENT PROFILES list (Lead, Brainstorm and Worker profiles with provider, model, mode and thinking) and the profile editor below it](assets/assets-screenshots-07e-settings-profiles.png)
 
-**AGENT PROFILES** is the list of ready-made agent setups. Every way of starting an agent (New Agent, Handoff, a Buddy restart, an Inbox topic, Digest) reads from it. Pick one in the **PROFILE** dropdown, edit it, then press **Save profile**. A profile marked "(install …)" needs its provider installed first.
+The **Profiles** tab configures how agents are dispatched across roles and provider models. It has three sections:
 
-The fields:
+1. **ROLES**: The Role Editor. Agents are dispatched by role (Lead, Brainstorm, Implement, Planner, Review, Pre-check, Art Director, Art Painter) rather than rigid profile names. The Planner role creates precise work orders; internal helper roles like Work Order are hidden. Each role defines its tier (`top`, `mid`, `cheap`), provider preference order, per-provider modes and thinking effort, prompt layers, and tool permissions.
+2. **TIER LADDER**: The Tier Ladder Editor. Maps tiers (`top`, `mid`, `cheap`) to specific models and thinking effort per provider family (Claude, Gemini, OpenCode).
+3. **LEGACY AGENT PROFILES**: Shows existing profiles from `~/.vibesquad/profiles.json`. Pickers across the app (New Agent, Buddy start) list roles with tier-ladder routing and optional model overrides (`<provider> · ladder model` or `<provider> · <model>`). Spawns requesting an old profile name still work, but saving a role makes legacy profiles read-only.
+
+The legacy profile fields:
 
 - **PROVIDER**: which tool runs the agent, for example Claude Code or Codex.
 - **MODEL**: which model that provider uses. See [Cheapest capable model](Concepts-Cheapest-Capable-Model).
@@ -72,8 +77,17 @@ The fields:
 - **FEATURE VALUES (JSON)**: extra provider options as JSON. Leave it alone unless a guide tells you what to put there.
 - **NOTES (PROJECT-NEUTRAL SYSTEM PROMPT LAYER)**: standing instructions added to every agent that uses this profile. Keep them general, not about one project. If a note looks project-specific, a warning appears under the box.
 
-- **Change it when:** you want a cheaper model for simple jobs, or a stricter mode for risky ones.
-- **Safe default:** keep the profiles VibeSquad gave you and change one field at a time.
+- **Change it when:** you want to adjust tier-ladder model assignments or customize role prompts and thinking effort.
+- **Safe default:** keep the default roles and tier ladder, and change one field at a time.
+
+## Crunch mode
+
+On the **Team** tab, each Squad editor includes a **Crunch mode** checkbox. When enabled, lanes in that Squad act on their leans end-to-end until there is a tryable build, stopping only for deletes, releases, money, and outward actions. Quality gates (review, test suite, UX review) still apply in full.
+
+Crunch mode can also be toggled from the top bar in Normal mode, the Host drawer on paired phones, or via the Command Palette (`Ctrl` + `K`).
+
+- **Change it when:** you want the Squad to run fast without stopping to ask for approval on each routine step.
+- **Safe default:** off. Turn on during active build sprints.
 
 ## Token thresholds (squad editor)
 
@@ -101,9 +115,9 @@ An amber **⚠ CONFIG WARNING** box appears at the top only when a config file c
 
 ## Runner & Providers
 
-![The Runner & Providers tab: one card per provider with a status pill, its version, an Enabled checkbox, and the Extra models, Extra modes and Default model fields](assets/assets-screenshots-07g-settings-runner.png)
+![The Runner & Providers tab: one card per provider with a status pill, its version, an Enabled checkbox, its Offered models list, and the Extra models, Extra modes and Default model fields](assets/assets-screenshots-07g-settings-runner.png)
 
-The runner is the background program that actually runs your agents. This tab lists the providers it can start (Claude Code, Codex and so on). VibeSquad finds them by probing the command-line tools installed on this PC. Each provider has a status pill, its version when known, and an **Enabled** checkbox. Three fields let you add to what the pickers offer:
+The runner is the background program that actually runs your agents. This tab lists the providers it can start (Claude Code, Codex and so on). VibeSquad finds them by probing the command-line tools installed on this PC. Each provider has a status pill, its version when known, and an **Enabled** checkbox. Under each provider, **OFFERED MODELS (N)** lists the models the pickers will show, with a small source note: **from CLI** (read live from the provider's command), **last good list** (the last successful read, used when the CLI can't be asked) or **built-in list** (the fallback). A failed read adds "probe failed" with the reason. **Refresh** asks the CLI again. Three fields let you add to what the pickers offer:
 
 - **EXTRA MODELS (comma-separated)**: model names to add to the list.
 - **EXTRA MODES (comma-separated)**: modes to add to the list.
@@ -114,13 +128,19 @@ The runner is the background program that actually runs your agents. This tab li
 - **Change it when:** a provider you installed isn't offered, or you want a model that isn't in the list.
 - **Safe default:** leave everything as found. Untick **Enabled** only for a provider you never want offered.
 
+### Quota alert banner and 70% soft quota line
+
+When a provider's usage window is nearly used up, a red, dismissible banner appears across the app, for example "Claude 5h: 8% left. Resets in 1h 20m. Spend a reset now?". **Open Usage** jumps to the Usage dashboard; **✕** dismisses that alert.
+
+VibeSquad enforces a **70% per-family soft quota line**. At or above 70% family quota usage (>= 70%), only interruptible work (`docs`, `audit`, `spike`, `pre-check`, and `mechanical` stakes) routes to that family, while non-interruptible work routes to the next family under its soft limit. If all candidate families exceed soft limits, routing falls back to the first family under hard quota limits (95% general, 85% for Claude via Antigravity).
+
 ## Remote Control
 
 The **Remote Control** tab lets paired phones, tablets and laptops open VibeSquad over your home network or a meshnet VPN. It has three parts:
 
 - **REMOTE CONTROL & REMOTE ACCESS**: the master switch, **Enabled** or **Off**. If a device reports that remote access is off on the PC, this is the one to turn on.
 - **DIRECT HOME LAN / NORDVPN MESHNET**: **Enabled** or **Off (loopback only)**. When on, VibeSquad serves HTTPS on port 4180 to your home network or meshnet and lists the addresses it is active on.
-- **LINK / PAIR A DEVICE**: the button **📱 Link / Pair a Device (QR & 6-Digit Code)** opens a window with a QR code and a 6-digit pairing code that expires after a short time. Scan the QR or type the code on the other device, and generate a new one when it expires. The window also shows the server addresses to type into the other device. A phone or browser may first need a one-time certificate step, which the same window explains.
+- **LINK / PAIR A DEVICE**: the button **📱 Link / Pair a Device (QR & 6-Digit Code)** opens a window with a QR code and a 6-digit pairing code that expires after 5 minutes. Scan the QR or type the code on the other device, and generate a new one when it expires. The window also shows the server addresses to type into the other device. A phone or browser may first need a one-time certificate step, which the same window explains.
 
 The window scrolls, so on a small screen you can reach everything; the header and **Close** stay put. From top to bottom it shows:
 
@@ -137,10 +157,16 @@ The window scrolls, so on a small screen you can reach everything; the header an
 
 **Revoking a device.** If a phone is lost or you no longer trust it, open **PAIRED DEVICES** and press **Revoke** next to its name. That device is signed out right away, including any live connection it had open, and has to pair again with a new code to come back. **↻ Refresh** reloads the list.
 
+**Phone Cockpit.** On a paired phone, opening the Host drawer shows a health line, the per-Squad **Crunch mode** toggle, a **PROVIDER** switch (**✶ Claude** / **◆ Gemini**) for the default provider, the pinned **TEAMS** list (tap to open or start a Buddy), and **⚙ Settings**.
+
+**Relay pairing link.** Only if an opt-in `wss://` `relay.endpoint` has been hand-edited into `~/.vibesquad/settings.json` (off by default; no hosted relay ships), the window also shows **RELAY PAIRING LINK (AWAY FROM LAN & MESHNET · END-TO-END ENCRYPTED)**. It carries the one-time code in the link's `#fragment`, and the phone pins the PC's relay key on first use. `vs host-key show` prints the key id and fingerprint; `vs host-key rotate` replaces it and revokes every paired device unless you add `--keep-devices`. `vs devices list` and `vs devices revoke` manage devices either way.
+
+**Approving a new device.** A code made on an already paired phone is not enough on its own: that phone is asked to **Approve** the new device within 60 seconds. Browser writes made with a device cookie must also come from the app's own origin. These are server checks.
+
 Pairing is always required, even with the network switch on. Treat the code like a password: don't post it, or a screenshot of it, anywhere.
 
 - **Change it when:** you want to use VibeSquad from your phone or a second PC.
 - **Safe default:** off. Turn it on only on a network you trust.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

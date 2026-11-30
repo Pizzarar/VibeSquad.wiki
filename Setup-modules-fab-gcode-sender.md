@@ -45,4 +45,4 @@ Run the PATH refresh first (see `START_HERE.md`, "PATH refresh").
 - Machines differ. Use your machine maker's own guide for settings.
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._

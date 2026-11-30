@@ -18,4 +18,4 @@ In any other agent, a worker is a sub-agent, or a fresh chat given one job and t
 Used in [Step 2](Guide-02-lead-and-workers).
 
 ---
-_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.3.0/guide) at v0.3.0; edit there, not here._
+_Mirrored from [guide/](https://github.com/Pizzarar/VibeSquad/tree/v0.4.0/guide) at v0.4.0; edit there, not here._
